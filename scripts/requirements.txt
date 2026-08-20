@@ -1,0 +1,12 @@
+# pf 可选依赖（按需安装）：
+#   CSV/JSON/手动记账：无需额外依赖（标准库即可）
+#   Excel 导入: openpyxl
+#   PDF 导入:   pdfplumber
+#   图片/截图 OCR: ocrmac（macOS Vision，推荐）或 tesseract + tesseract-lang
+#   汇率抓取:   无需依赖（urllib 标准库，frankfurter.app 免费接口）
+#
+# 安装示例（macOS，含 Vision OCR）：
+#   python3 -m venv ~/.finance/venv && ~/.finance/venv/bin/pip install -r requirements.txt
+openpyxl>=3.1
+pdfplumber>=0.11
+ocrmac>=0.4.5
